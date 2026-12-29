@@ -247,6 +247,20 @@ extension Proposal.Issue {
         message: "Implementation links to a non-Swift repository."
     )
 
+    static let bareImplementationURL = Proposal.Issue(
+        kind: .warning,
+        code: 81,
+        message: "Implementation contains a bare URL.",
+        suggestion: "Use a Markdown link, for example [PR](https://github.com/swiftlang/swift/pull/1223)."
+    )
+
+    static let implementationGitHubShorthand = Proposal.Issue(
+        kind: .warning,
+        code: 82,
+        message: "Implementation contains a GitHub shorthand reference.",
+        suggestion: "Use a Markdown link, for example [swiftlang/swift#1223](https://github.com/swiftlang/swift/pull/1223)."
+    )
+
     // MARK: - Upcoming Feature Flag
     static let upcomingFeatureFlagExtractionFailure = Proposal.Issue(
         kind: .error,
