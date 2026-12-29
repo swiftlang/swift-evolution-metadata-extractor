@@ -16,6 +16,8 @@ struct ImplementationExtractor: MarkupWalker, ValueExtractor {
     init(source: HeaderFieldSource) { self.source = source }
 
     private var issues = IssueWrapper()
+    private var containsBareURL = false
+    private var containsGitHubShorthand = false
     private var implementaton: [Proposal.Implementation]? {
         _implementaton.isEmpty ? nil : _implementaton
     }
@@ -24,6 +26,12 @@ struct ImplementationExtractor: MarkupWalker, ValueExtractor {
     mutating func extractValue() -> ExtractionResult<[Proposal.Implementation]> {
         if let (_ , headerField) = source["Implementation", "Implementations"] {
             visit(headerField)
+            if containsBareURL {
+                issues.reportIssue(.bareImplementationURL, source: source)
+            }
+            if containsGitHubShorthand {
+                issues.reportIssue(.implementationGitHubShorthand, source: source)
+            }
         }
         // Implementation field is optional. Take no action / add no warning if it is not found
         
@@ -31,6 +39,18 @@ struct ImplementationExtractor: MarkupWalker, ValueExtractor {
     }
 
     
+    // Bare URLs and GitHub shorthands remain Text nodes in CommonMark.
+    // Do not descend into explicit links or diagnose inline code as prose.
+    mutating func visitText(_ text: Text) {
+        let value = text.string
+        if value.contains(/(?i)(?:^|[^\w@])(?:https?:\/\/[^\s<>]+|www\.[a-z0-9][a-z0-9.-]*\.[a-z]{2,})/) {
+            containsBareURL = true
+        }
+        if value.contains(/(?:^|[^\w.\/@-])[a-zA-Z0-9][a-zA-Z0-9-]*\/[a-zA-Z0-9_.-]+#[0-9]+\b/) {
+            containsGitHubShorthand = true
+        }
+    }
+
     mutating func visitLink(_ link: Link) -> () {
         guard let values = LinkInfo(link: link) else {
             // VALIDATION ENHANCEMENT: Add warning or error malformed / misformatted status

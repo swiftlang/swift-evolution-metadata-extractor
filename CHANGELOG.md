@@ -12,6 +12,7 @@ Add new items at the end of the relevant section under **Unreleased**.
 - Improve Implemented version validation ([#144])
     - Add stricter validation
     - Report diagnostic messages for common errors
+- Warn about bare URLs and GitHub shorthand references in Implementation fields
 
 ### Fixes
 

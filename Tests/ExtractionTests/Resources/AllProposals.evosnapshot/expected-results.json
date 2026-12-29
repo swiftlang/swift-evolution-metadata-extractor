@@ -13589,7 +13589,15 @@
         "version" : "5.7"
       },
       "summary" : "Swift strings provide an obsessively Unicode-forward model of programming with strings. String processing with `Collection`'s algorithms is woefully inadequate for many day-to-day tasks compared to other popular programming and scripting languages.",
-      "title" : "Regex Type and Overview"
+      "title" : "Regex Type and Overview",
+      "warnings" : [
+        {
+          "code" : 81,
+          "kind" : "warning",
+          "message" : "Implementation contains a bare URL.",
+          "suggestion" : "Use a Markdown link, for example [PR](https:\/\/github.com\/swiftlang\/swift\/pull\/1223)."
+        }
+      ]
     },
     {
       "authors" : [
@@ -13834,7 +13842,15 @@
         "version" : "5.7"
       },
       "summary" : "A regex declares a string processing algorithm using syntax familiar across a variety of languages and tools throughout programming history. We propose the ability to create a regex at run time from a string containing regex syntax (detailed here), API for accessing the match and captures, and a means to convert between an existential capture representation and concrete types.",
-      "title" : "Regex Syntax and Run-time Construction"
+      "title" : "Regex Syntax and Run-time Construction",
+      "warnings" : [
+        {
+          "code" : 81,
+          "kind" : "warning",
+          "message" : "Implementation contains a bare URL.",
+          "suggestion" : "Use a Markdown link, for example [PR](https:\/\/github.com\/swiftlang\/swift\/pull\/1223)."
+        }
+      ]
     },
     {
       "authors" : [
@@ -17429,7 +17445,15 @@
         "version" : "6.0"
       },
       "summary" : "We propose a new, [limited](#limitations) protocol `BitwiseCopyable` that *can* be conformed to by types that are \"bitwise-copyable\"[^1]--that is, that can be moved or copied with direct calls to `memcpy` and which require no special destroy operation. When compiling generic code with such constraints, the compiler can emit these efficient operations directly, only requiring minimal overhead to look up the size of the value at runtime. Alternatively, developers can use this constraint to selectively provide high-performance variations of specific operations, such as bulk copying of a container.",
-      "title" : "BitwiseCopyable"
+      "title" : "BitwiseCopyable",
+      "warnings" : [
+        {
+          "code" : 81,
+          "kind" : "warning",
+          "message" : "Implementation contains a bare URL.",
+          "suggestion" : "Use a Markdown link, for example [PR](https:\/\/github.com\/swiftlang\/swift\/pull\/1223)."
+        }
+      ]
     },
     {
       "authors" : [
@@ -18469,7 +18493,15 @@
         "state" : "accepted"
       },
       "summary" : "Regex supports lookahead assertions, but does not currently support lookbehind assertions. We propose adding these.",
-      "title" : "Regex lookbehind assertions"
+      "title" : "Regex lookbehind assertions",
+      "warnings" : [
+        {
+          "code" : 81,
+          "kind" : "warning",
+          "message" : "Implementation contains a bare URL.",
+          "suggestion" : "Use a Markdown link, for example [PR](https:\/\/github.com\/swiftlang\/swift\/pull\/1223)."
+        }
+      ]
     },
     {
       "authors" : [
@@ -18551,7 +18583,15 @@
         "version" : "6.1"
       },
       "summary" : "Over the past years the package ecosystem has grown tremendously in both the amount of packages and the functionality that individual packages offer. Additionally, Swift is being used in more environments such as embedded systems or Wasm. This proposal aims to give package authors a new tool to conditionalize the features they offer and the dependencies that they use.",
-      "title" : "Package traits"
+      "title" : "Package traits",
+      "warnings" : [
+        {
+          "code" : 81,
+          "kind" : "warning",
+          "message" : "Implementation contains a bare URL.",
+          "suggestion" : "Use a Markdown link, for example [PR](https:\/\/github.com\/swiftlang\/swift\/pull\/1223)."
+        }
+      ]
     },
     {
       "authors" : [
@@ -19121,7 +19161,15 @@
         "version" : "6.2"
       },
       "summary" : "A large part of Swift Concurrency is its Structured Concurrency model, in which tasks automatically form parent-child relationships, and inherit certain traits from their parent task. For example, a task started from a medium priority task, also starts on the medium priority, and not only that – if the parent task gets awaited on from a higher priority task, the parent's as well as all of its child tasks' task priority will be escalated in order to avoid priority inversion problems.",
-      "title" : "Task Priority Escalation APIs"
+      "title" : "Task Priority Escalation APIs",
+      "warnings" : [
+        {
+          "code" : 81,
+          "kind" : "warning",
+          "message" : "Implementation contains a bare URL.",
+          "suggestion" : "Use a Markdown link, for example [PR](https:\/\/github.com\/swiftlang\/swift\/pull\/1223)."
+        }
+      ]
     },
     {
       "authors" : [
@@ -19252,7 +19300,15 @@
         "version" : "6.2"
       },
       "summary" : "This document proposes to allow `Optional` and `Result` to hold instances of nonescapable types, and continues the work of adding support for noncopyable and nonescapable types throughout the Swift Standard Library.",
-      "title" : "Standard Library Primitives for Nonescapable Types"
+      "title" : "Standard Library Primitives for Nonescapable Types",
+      "warnings" : [
+        {
+          "code" : 81,
+          "kind" : "warning",
+          "message" : "Implementation contains a bare URL.",
+          "suggestion" : "Use a Markdown link, for example [PR](https:\/\/github.com\/swiftlang\/swift\/pull\/1223)."
+        }
+      ]
     },
     {
       "authors" : [
@@ -19543,7 +19599,15 @@
         "version" : "6.2"
       },
       "summary" : "In [SE-0424: Custom isolation checking for SerialExecutor](https:\/\/github.com\/swiftlang\/swift-evolution\/blob\/main\/proposals\/0424-custom-isolation-checking-for-serialexecutor.md) we introduced a way for custom executors implementing the `SerialExecutor` protocol to assert and assume the static isolation if the dynamic check succeeded. This proposal extends these capabilities, allowing custom executors to not only \"check and crash if assumption was wrong\", but also check and act on the result of the check.",
-      "title" : "Improved Custom SerialExecutor isolation checking for Concurrency Runtime"
+      "title" : "Improved Custom SerialExecutor isolation checking for Concurrency Runtime",
+      "warnings" : [
+        {
+          "code" : 81,
+          "kind" : "warning",
+          "message" : "Implementation contains a bare URL.",
+          "suggestion" : "Use a Markdown link, for example [PR](https:\/\/github.com\/swiftlang\/swift\/pull\/1223)."
+        }
+      ]
     },
     {
       "authors" : [
@@ -19588,7 +19652,15 @@
         "version" : "6.2"
       },
       "summary" : "Swift Concurrency's primary means of entering an asynchronous context is creating a Task (structured or unstructured), and from there onwards it is possible to call asynchronous functions, and execution of the current work may *suspend*.",
-      "title" : "Starting tasks synchronously from caller context"
+      "title" : "Starting tasks synchronously from caller context",
+      "warnings" : [
+        {
+          "code" : 81,
+          "kind" : "warning",
+          "message" : "Implementation contains a bare URL.",
+          "suggestion" : "Use a Markdown link, for example [PR](https:\/\/github.com\/swiftlang\/swift\/pull\/1223)."
+        }
+      ]
     },
     {
       "authors" : [
@@ -19722,7 +19794,15 @@
         "version" : "6.2"
       },
       "summary" : "Observation was introduced to add the ability to observe changes in graphs of objects. The initial tools for observation afforded seamless integration into SwiftUI, however aiding SwiftUI is not the only intent of the module - it is more general than that. This proposal describes a new safe, ergonomic and composable way to observe changes to models using an AsyncSequence, starting transactions at the first willSet and then emitting a value upon that transaction end at the first point of consistency by interoperating with Swift Concurrency.",
-      "title" : "Transactional Observation of Values"
+      "title" : "Transactional Observation of Values",
+      "warnings" : [
+        {
+          "code" : 81,
+          "kind" : "warning",
+          "message" : "Implementation contains a bare URL.",
+          "suggestion" : "Use a Markdown link, for example [PR](https:\/\/github.com\/swiftlang\/swift\/pull\/1223)."
+        }
+      ]
     },
     {
       "authors" : [
@@ -20292,7 +20372,15 @@
         "version" : "6.2"
       },
       "summary" : "Swift 5.8 introduced [upcoming features](https:\/\/github.com\/swiftlang\/swift-evolution\/blob\/main\/proposals\/0362-piecemeal-future-features.md), which enabled piecemeal adoption of individual source-incompatible changes that are included in a language mode. Many upcoming features have a mechanical migration, meaning the compiler can determine the exact source changes necessary to allow the code to compile under the upcoming feature while preserving the behavior of the code. This proposal seeks to improve the experience of enabling individual Swift features by providing an integrated mechanism for producing these source code modifications automatically.",
-      "title" : "Migration tooling for Swift features"
+      "title" : "Migration tooling for Swift features",
+      "warnings" : [
+        {
+          "code" : 81,
+          "kind" : "warning",
+          "message" : "Implementation contains a bare URL.",
+          "suggestion" : "Use a Markdown link, for example [PR](https:\/\/github.com\/swiftlang\/swift\/pull\/1223)."
+        }
+      ]
     },
     {
       "authors" : [
@@ -20429,7 +20517,15 @@
         "version" : "6.3"
       },
       "summary" : "`EncodingError` and `DecodingError` do not specify any custom debug description. The default descriptions bury the useful information in a format that is difficult to read. Less experienced developers may assume they are not human-readable at all, even though they contain useful information. The proposal is to conform `EncodingError` and `DecodingError` to `CustomDebugStringConvertible` and provide nicely formatted debug output.",
-      "title" : "Improve `EncodingError` and `DecodingError`'s printed descriptions"
+      "title" : "Improve `EncodingError` and `DecodingError`'s printed descriptions",
+      "warnings" : [
+        {
+          "code" : 81,
+          "kind" : "warning",
+          "message" : "Implementation contains a bare URL.",
+          "suggestion" : "Use a Markdown link, for example [PR](https:\/\/github.com\/swiftlang\/swift\/pull\/1223)."
+        }
+      ]
     },
     {
       "authors" : [
@@ -22200,7 +22296,15 @@
         "state" : "accepted"
       },
       "summary" : "This proposal introduces `withDeadline`, a function that executes asynchronous operations with a composable absolute time limit. The function accepts a continuous clock instant representing the deadline by which the operation must complete. If the operation completes before the deadline, the function returns the result; if the deadline expires first, the operation is cancelled.",
-      "title" : "withDeadline"
+      "title" : "withDeadline",
+      "warnings" : [
+        {
+          "code" : 81,
+          "kind" : "warning",
+          "message" : "Implementation contains a bare URL.",
+          "suggestion" : "Use a Markdown link, for example [PR](https:\/\/github.com\/swiftlang\/swift\/pull\/1223)."
+        }
+      ]
     },
     {
       "authors" : [
@@ -22714,7 +22818,15 @@
         "version" : "Next"
       },
       "summary" : "This proposal extends the `@section` attribute introduced in [SE-0492](https:\/\/github.com\/swiftlang\/swift-evolution\/blob\/main\/proposals\/0492-section-control.md) to also allow functions to be annotated with `@section`. This can be useful in embedded systems where some code (for example the boot code for firmware) needs to be in a particular section in the binary.",
-      "title" : "Section Placement Control for Functions"
+      "title" : "Section Placement Control for Functions",
+      "warnings" : [
+        {
+          "code" : 81,
+          "kind" : "warning",
+          "message" : "Implementation contains a bare URL.",
+          "suggestion" : "Use a Markdown link, for example [PR](https:\/\/github.com\/swiftlang\/swift\/pull\/1223)."
+        }
+      ]
     },
     {
       "authors" : [
@@ -22992,7 +23104,15 @@
         "version" : "Next"
       },
       "summary" : "InlineArray conditionally conforms to Equatable and Hashable when Element does.",
-      "title" : "InlineArray: Hashable"
+      "title" : "InlineArray: Hashable",
+      "warnings" : [
+        {
+          "code" : 81,
+          "kind" : "warning",
+          "message" : "Implementation contains a bare URL.",
+          "suggestion" : "Use a Markdown link, for example [PR](https:\/\/github.com\/swiftlang\/swift\/pull\/1223)."
+        }
+      ]
     },
     {
       "authors" : [
